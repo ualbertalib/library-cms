@@ -152,7 +152,7 @@ GEM
     htmlentities (4.4.2)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    image_processing (2.2.0)
+    image_processing (2.3.0)
     io-console (0.8.2)
     irb (1.18.0)
       pp (>= 0.6.0)
@@ -241,7 +241,7 @@ GEM
       date
       stringio
     public_suffix (7.1.0)
-    puma (8.1.2)
+    puma (8.1.4)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -417,7 +417,7 @@ DEPENDENCIES
   config
   cssbundling-rails
   htmlentities
-  image_processing (~> 2.2)
+  image_processing (~> 2.3)
   jbuilder (~> 2.15)
   jsbundling-rails
   json (~> 2.3)
