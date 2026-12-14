@@ -152,7 +152,7 @@ GEM
     htmlentities (4.4.2)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    image_processing (2.2.0)
+    image_processing (2.3.1)
     io-console (0.8.2)
     irb (1.18.0)
       pp (>= 0.6.0)
@@ -228,7 +228,7 @@ GEM
     parser (3.3.12.0)
       ast (~> 2.4.1)
       racc
-    passenger (6.2.2)
+    passenger (6.3.0)
       logger (>= 1.7.0)
       rack (>= 1.6.13)
       rackup (>= 1.0.1)
@@ -241,7 +241,7 @@ GEM
       date
       stringio
     public_suffix (7.1.0)
-    puma (8.1.2)
+    puma (8.2.0)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -417,14 +417,14 @@ DEPENDENCIES
   config
   cssbundling-rails
   htmlentities
-  image_processing (~> 2.2)
+  image_processing (~> 2.3)
   jbuilder (~> 2.15)
   jsbundling-rails
   json (~> 2.3)
   listen (>= 3.0.5, < 3.11)
   mysql2 (~> 0.5.7)
-  passenger (~> 6.2)
-  puma (~> 8.1)
+  passenger (~> 6.3)
+  puma (~> 8.2)
   rails (~> 8.1.1)
   rdoc (>= 6.6.3.1)
   rollbar
