@@ -9,9 +9,9 @@ gem "rails", "~> 8.1.1"
 
 gem "mysql2", "~> 0.5.7"
 # Use Puma as the app server
-gem "puma", "~> 8.1"
+gem "puma", "~> 8.2"
 # But we use passenger in production
-gem "passenger", "~> 6.2"
+gem "passenger", "~> 6.3"
 
 # Use Uglifier as compressor for JavaScript assets
 gem "uglifier", ">= 1.3.0"
@@ -32,7 +32,7 @@ gem "rollbar"
 gem "jbuilder", "~> 2.15"
 
 # Use ActiveStorage variant
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 
 gem "comfortable_mexican_sofa", github: "restarone/comfortable-mexican-sofa", tag: "3.5"
 
